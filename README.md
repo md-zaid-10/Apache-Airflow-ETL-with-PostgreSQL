@@ -227,8 +227,3 @@ docker compose down        # add -v to also delete the stored data
 ```
 
 ---
-
-## 🔐 Notes
-
-- ⚠️ The Postgres credentials in `docker-compose.yaml` (`postgres` / `postgres`) are for **local development only**.
-- 🔑 Never commit API keys. Keep them in Airflow connections or in the gitignored `airflow_settings.yaml`.
