@@ -180,7 +180,7 @@ astro dev start
 ```
 
 ### 4️⃣ Open the Airflow UI
-🌐 **URL:** [http://localhost:8080](http://localhost:8080)
+🌐 **URL:** [http://localhost:8080]
 
 ### 5️⃣ Add the Airflow connections
 Go to **Admin → Connections** and create:
